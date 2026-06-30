@@ -1,0 +1,6 @@
+# robots.txt for JGIX Global
+User-agent: *
+Allow: /
+
+# Sitemap
+Sitemap: https://jgix.global/sitemap.xml
