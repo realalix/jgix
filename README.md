@@ -13,10 +13,9 @@ Official website for **JGIX (Jagadeesh Global Industries)** — practical digita
 - Basic Web3 services (wallet connect, basic smart contract deployment, token/NFT showcase pages, Web3.js/Ethers.js integration)
 
 ## Tech Stack
-- Next.js 14 (App Router)
+- Next.js 14 (static export)
 - React 18 + TypeScript
 - Tailwind CSS + Framer Motion
-- Resend (contact form email)
 
 ## Local Development
 ```bash
@@ -25,28 +24,25 @@ npm run dev
 ```
 Open `http://localhost:3000`.
 
-## Environment Variables
-Create `.env.local` (do not commit secrets):
-```env
-RESEND_API_KEY=your_resend_api_key
-CONTACT_FROM_EMAIL=JGIX Contact Form <contact@your-verified-domain.com>
-CONTACT_TO_EMAIL=official.jgix@gmail.com
-```
-
 ## Scripts
 - `npm run dev` — start dev server
-- `npm run build` — production build
-- `npm run start` — run production server
+- `npm run build` — build static site to `out/`
+- `npm run start` — run production server (non-export mode)
 - `npm run lint` — lint (requires ESLint setup)
 
-## Deploy
+## Deploy to GitHub Pages
+This repo includes a GitHub Actions workflow (`.github/workflows/deploy.yml`).
+
 1. Push to GitHub.
-2. Import the repo in Vercel.
-3. Add the environment variables above.
-4. Deploy and connect your domain.
+2. In repo **Settings → Pages**, set **Source** to **GitHub Actions**.
+3. Push to `main` (or run the workflow manually). The site will deploy automatically.
+
+**Notes**
+- GitHub Pages is static hosting, so the contact form opens the visitor's email app (`mailto:`) instead of sending via server API.
+- For a server-backed form, use a form service (Formspree/Web3Forms) or deploy on Vercel with a `/api` route.
 
 ## Project Structure
-- `app/` — layout, page, global styles, contact API route
+- `app/` — layout, page, global styles
 - `components/` — UI sections (hero, services, work, contact, footer, etc.)
 - `lib/siteData.ts` — site content/config (services, work, contact, links)
 - `public/` — static assets
