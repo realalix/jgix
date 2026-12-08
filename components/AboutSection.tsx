@@ -16,15 +16,15 @@ export function AboutSection() {
             transition={{ duration: 0.8 }}
             viewport={{ once: true }}
           >
-            <span className="badge-luxury">Our Story</span>
+            <span className="badge-luxury">Why JGIX</span>
             <h2 className="text-5xl md:text-6xl font-display font-bold mt-6 mb-6 leading-tight text-white">
-              Visionary <span className="gradient-text">Leadership</span>
+              Practical Tech, <span className="gradient-text">Real Outcomes</span>
             </h2>
             <p className="text-slate-300 text-lg leading-relaxed mb-6 font-light">
-              Jagadeesh Global Industries stands as a beacon of strategic excellence in the global technology sector. Our mission transcends profit—we cultivate ecosystems of innovation where transformative ideas flourish.
+              JGIX helps businesses save time and grow with hands-on digital solutions. From Python automation and websites to integrations, AI chatbots, and WordPress support, we focus on work that actually moves the needle.
             </p>
             <p className="text-slate-300 text-lg leading-relaxed mb-8 font-light">
-              With a meticulously curated portfolio of software ventures, we combine deep industry expertise with unwavering commitment to operational excellence and sustainable growth.
+              We keep it simple: understand the problem, build the right solution, and deliver reliably. No bloated process—just clean execution and support you can count on.
             </p>
             <div className="space-y-4">
               {aboutHighlights.map((item, i) => (

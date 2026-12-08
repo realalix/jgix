@@ -24,7 +24,7 @@ export function Footer() {
               <span className="text-lg font-display font-bold gradient-text">JGIX</span>
             </div>
             <p className="text-slate-400 text-sm leading-relaxed font-light">
-              Defining excellence in global venture leadership and strategic innovation.
+              Practical digital solutions—automation, websites, integrations, and support built for real business results.
             </p>
           </div>
 
@@ -72,9 +72,9 @@ export function Footer() {
         <div className="flex flex-col md:flex-row items-center justify-between">
           <p className="text-slate-500 text-sm font-light">© {new Date().getFullYear()} Jagadeesh Global Industries. All rights reserved.</p>
           <div className="flex gap-6 mt-4 md:mt-0">
+            <a href="#services" className="footer-link text-slate-500 text-sm transition-all duration-300 font-light">Services</a>
+            <a href="#work" className="footer-link text-slate-500 text-sm transition-all duration-300 font-light">Work</a>
             <a href="#contact" className="footer-link text-slate-500 text-sm transition-all duration-300 font-light">Contact</a>
-            <a href="#about" className="footer-link text-slate-500 text-sm transition-all duration-300 font-light">Privacy</a>
-            <a href="#values" className="footer-link text-slate-500 text-sm transition-all duration-300 font-light">Terms</a>
           </div>
         </div>
       </div>

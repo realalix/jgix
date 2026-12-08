@@ -1,11 +1,18 @@
 import { NextResponse } from 'next/server';
 import { Resend } from 'resend';
 
-const resend = new Resend(process.env.RESEND_API_KEY);
 const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
+function getResendClient() {
+  const apiKey = process.env.RESEND_API_KEY;
+  if (!apiKey) {
+    throw new Error('Missing RESEND_API_KEY');
+  }
+  return new Resend(apiKey);
+}
+
 export async function POST(request: Request) {
-  const body = await request.json();
+  const body = await request.json().catch(() => null);
   const name = String(body?.name ?? '').trim();
   const email = String(body?.email ?? '').trim();
   const message = String(body?.message ?? '').trim();
@@ -19,10 +26,13 @@ export async function POST(request: Request) {
   }
 
   try {
+    const resend = getResendClient();
+    const from = process.env.CONTACT_FROM_EMAIL || 'JGIX Contact Form <onboarding@resend.dev>';
+    const to = process.env.CONTACT_TO_EMAIL || 'official.jgix@gmail.com';
+
     await resend.emails.send({
-      // from: 'JGIX Contact Form <contact@jgix.global>', // Use after domain verification
-      from: 'JGIX Contact Form <onboarding@resend.dev>', // Testing only - works instantly
-      to: ['official.jgix@gmail.com'],
+      from,
+      to: [to],
       subject: `New Contact Form Submission from ${name}`,
       replyTo: email,
       html: `
@@ -33,7 +43,6 @@ export async function POST(request: Request) {
       `,
     });
 
-    console.info('Contact email sent successfully:', { name, email });
     return NextResponse.json({ message: 'Thank you! Your inquiry has been received. We will respond soon.' });
   } catch (error) {
     console.error('Failed to send email:', error);

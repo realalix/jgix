@@ -5,8 +5,9 @@ import { NavBar } from '@/components/NavBar';
 import { HeroSection } from '@/components/HeroSection';
 import { StatsGrid } from '@/components/StatsGrid';
 import { AboutSection } from '@/components/AboutSection';
+import { ServicesSection } from '@/components/ServicesSection';
 import { CoreValuesSection } from '@/components/CoreValuesSection';
-import { PortfolioHub } from '@/components/PortfolioHub';
+import { WorkSection } from '@/components/WorkSection';
 import { CtaSection } from '@/components/CtaSection';
 import { ContactSection } from '@/components/ContactSection';
 import { Footer } from '@/components/Footer';
@@ -87,8 +88,9 @@ export default function HomePage() {
       <HeroSection scrollY={scrollY} />
       <StatsGrid />
       <AboutSection />
+      <ServicesSection />
       <CoreValuesSection />
-      <PortfolioHub />
+      <WorkSection />
       <CtaSection />
       <ContactSection formData={formData} onChange={handleFormChange} onSubmit={handleSubmit} status={formStatus} />
       <Footer />

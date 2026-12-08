@@ -2,7 +2,7 @@
 
 import Image from 'next/image';
 import { motion } from 'framer-motion';
-import { ArrowRight, Crown, Menu, X } from 'lucide-react';
+import { Menu, X } from 'lucide-react';
 import { navLinks } from '@/lib/siteData';
 
 interface NavBarProps {
@@ -65,14 +65,14 @@ export function NavBar({ scrolled, mobileMenuOpen, setMobileMenuOpen }: NavBarPr
             {mobileMenuOpen ? <X className="w-5 h-5" /> : <Menu className="w-5 h-5" />}
           </button>
 
-          <motion.button
+          <motion.a
+            href="#contact"
             className="hidden md:inline-flex btn-luxury btn-sparkle btn-nav-shimmer"
             whileHover={{ scale: 1.05 }}
             whileTap={{ scale: 0.95 }}
-            type="button"
           >
             Partner With Us
-          </motion.button>
+          </motion.a>
         </div>
 
         {mobileMenuOpen && (

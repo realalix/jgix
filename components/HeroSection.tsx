@@ -49,15 +49,14 @@ export function HeroSection({ scrollY }: HeroSectionProps) {
             transition={{ duration: 2, repeat: Infinity }}
           >
             <Crown className="w-4 h-4" />
-            <span>Premium Global Ventures</span>
+            <span>Reliable Digital Services</span>
           </motion.div>
           <div className="mb-8 flex flex-col sm:flex-row items-center justify-center gap-3 text-center">
             <span className="rounded-full border border-amber-300/20 bg-slate-900/60 px-4 py-2 text-amber-200 uppercase tracking-[0.35em] text-xs font-semibold">
-              Parent Company
-            </span>
+              Automation</span>
             <span className="hidden sm:inline-block h-px w-14 bg-amber-300/40" />
             <span className="rounded-full border border-amber-300/20 bg-slate-900/60 px-4 py-2 text-amber-200 uppercase tracking-[0.35em] text-xs font-semibold">
-              Curated Software Brands
+              Web & AI Solutions
             </span>
           </div>
 
@@ -102,12 +101,12 @@ export function HeroSection({ scrollY }: HeroSectionProps) {
             transition={{ duration: 1, delay: 0.3 }}
           >
             <motion.a
-              href="#companies"
+              href="#services"
               className="btn-luxury btn-sparkle btn-hero-glow"
               whileHover={{ scale: 1.05 }}
               whileTap={{ scale: 0.95 }}
             >
-              Explore Portfolio
+              Explore Services
               <ArrowRight className="inline ml-2 w-5 h-5" />
             </motion.a>
             <motion.a
@@ -116,7 +115,7 @@ export function HeroSection({ scrollY }: HeroSectionProps) {
               whileHover={{ scale: 1.05 }}
               whileTap={{ scale: 0.95 }}
             >
-              Start Conversation
+              Get a Free Quote
             </motion.a>
           </motion.div>
         </motion.div>

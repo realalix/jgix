@@ -16,10 +16,10 @@ export function CtaSection() {
           viewport={{ once: true }}
         >
           <h2 className="text-5xl md:text-6xl font-display font-bold mb-8">
-            Join Our <span className="gradient-text">Excellence</span> Initiative
+            Need a Reliable <span className="gradient-text">Tech Partner</span>?
           </h2>
           <p className="text-slate-300 text-xl max-w-2xl mx-auto mb-12 leading-relaxed font-light">
-            Partner with JGIX and access a global network of visionary leaders, strategic resources, and unparalleled opportunities. Let's shape tomorrow's innovation landscape together.
+            From automation scripts to websites, integrations, and chatbot setup, JGIX helps you ship faster and solve real business problems.
           </p>
           <motion.a
             href="#contact"
@@ -27,7 +27,7 @@ export function CtaSection() {
             whileHover={{ scale: 1.05 }}
             whileTap={{ scale: 0.95 }}
           >
-            Begin Your Journey
+            Get a Free Quote
             <ArrowRight className="inline ml-2 w-5 h-5" />
           </motion.a>
         </motion.div>

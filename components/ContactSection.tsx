@@ -30,7 +30,7 @@ export function ContactSection({ formData, onChange, onSubmit, status }: Contact
               Let's <span className="gradient-text">Connect</span>
             </h2>
             <p className="text-slate-300 text-lg leading-relaxed mb-12 font-light">
-              We're always open to discussing new ventures, partnerships, and opportunities. Reach out and let's explore how JGIX can empower your vision.
+              Need automation, a website, a fix, or an integration? Tell us what you’re building and we’ll get back with a practical plan.
             </p>
             <div className="space-y-8">
               {contactMethods.map((contact: ContactMethod, i) => {

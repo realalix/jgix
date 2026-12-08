@@ -10,20 +10,20 @@ const playfair = Playfair_Display({
 });
 
 export const metadata: Metadata = {
-  title: "JGIX | Jagadeesh Global Industries - Premium Parent Company",
-  description: "The premier parent company powering a diverse portfolio of innovative software companies. We drive global digital transformation through strategic investments, exceptional talent, and visionary leadership.",
+  title: "JGIX | Automation, Websites & AI Solutions",
+  description: "JGIX builds practical digital solutions: Python automation, website development, bug fixing, API integration, database setup, AI chatbots, WordPress, and basic Web3 services.",
   metadataBase: new URL('https://jgix.global'),
   openGraph: {
-    title: "JGIX | Jagadeesh Global Industries",
-    description: "Driving global digital transformation through strategic investments, exceptional talent, and visionary leadership.",
+    title: "JGIX | Automation, Websites & AI Solutions",
+    description: "Practical digital solutions for real businesses—automation, websites, integrations, AI chatbots, WordPress, and basic Web3 services.",
     url: "https://jgix.global",
     siteName: "JGIX",
     images: [
       {
-        url: "/230720207.png", // Use your existing image or create a dedicated OG image
+        url: "/230720207.png",
         width: 1200,
         height: 630,
-        alt: "JGIX - Connected Ventures. Exponential Impact.",
+        alt: "JGIX - Build. Automate. Scale.",
       },
     ],
     locale: "en_US",
@@ -31,8 +31,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "JGIX | Jagadeesh Global Industries",
-    description: "The premier parent company powering innovative software companies worldwide.",
+    title: "JGIX | Automation, Websites & AI Solutions",
+    description: "Python automation, websites, API integrations, AI chatbots, WordPress, and basic Web3 services.",
     images: ["/230720207.png"],
   },
 };
